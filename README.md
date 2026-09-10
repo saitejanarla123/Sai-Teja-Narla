@@ -2,7 +2,7 @@
 
 🎓 B.Tech student and aspiring **Data Analyst** focused on turning data into actionable business insights.
 
-* 📊 Skilled in **SQL, Python, Power BI, Excel, and Tableau**
+* 📊 Skilled in **SQL, Python, Power BI, Excel**
 * 🔍 Experienced in **data cleaning, EDA, KPI analysis, profitability analysis, customer analytics, and dashboard development**
 * 🛒 Analysed **50K+ e-commerce transactions** to identify profitability trends, discount impact, category performance, and loss-making orders.
 * 💰 Identified **35%+ discounting as a key loss driver** across 7K+ orders.
